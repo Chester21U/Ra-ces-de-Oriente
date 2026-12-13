@@ -360,6 +360,30 @@ nav.main a.on{color:#fff}
 @media(max-width:900px){@keyframes nudge{0%,100%{translate:0 0}50%{translate:0 0}}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
+
+<style id="integra">
+:root{--card:light-dark(#ffffff,#10293a);--cardline:light-dark(#0f3d5c14,#ffffff1c);--shadow:light-dark(0 12px 32px #0f3d5c1c,0 14px 34px #00000059)}
+.card,.act,.schema .box,.fields,.qa,.credits,.inv,.maplegend div,.facts div,.diag button,.search input,.chip:not([aria-pressed=true]){border:1px solid var(--cardline)!important}
+.card,.fields,.credits,.inv{background:var(--card)}
+.card .in{background:var(--card)}
+.act{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 18%,var(--card)) 0,var(--card) 140px)!important}
+.schema .box{background:linear-gradient(180deg,color-mix(in srgb,var(--c) 18%,var(--card)) 0,var(--card) 110px)!important}
+.f>dd{background:var(--card)}
+.f>dt{background:color-mix(in srgb,var(--tone) 15%,var(--card))!important}
+.f:nth-child(even)>dd{background:color-mix(in srgb,var(--tone) 5%,var(--card))!important}
+.fields .f{border-top-color:var(--cardline)}
+.qa{background:color-mix(in srgb,var(--tone) 14%,var(--card))!important}
+.maplegend div{background:var(--card)!important;border-left:4px solid var(--c)!important}
+.chip:not([aria-pressed=true]),.search input{background:var(--card)}
+.credits td,.inv td{border-bottom-color:var(--cardline)}
+.diag button{background:var(--card);padding:clamp(10px,1.4vw,16px);border-radius:18px;text-align:left;color:var(--ink);cursor:zoom-in}
+.diag button img{border-radius:10px;box-shadow:0 0 0 1px var(--cardline)}
+.diag button span{display:block;margin-top:10px;font-size:14.5px;font-weight:600;color:var(--soft)}
+.qr{box-shadow:0 0 0 1px var(--cardline),0 8px 20px #0003}
+:root[data-theme=dark] .diag button img{filter:brightness(.9) contrast(1.05)}
+:root[data-theme=dark] .gal img,:root[data-theme=dark] .fhead img,:root[data-theme=dark] .card img{filter:brightness(.94)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .diag button img{filter:brightness(.9) contrast(1.05)}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -652,8 +676,8 @@ nav.main a.on{color:#fff}
    <div class="box"><h3>Fuentes y registros</h3><p class="what">Lo que respalda cada dato de la ficha.</p><ul><li>Documentos: referencias en formato APA</li><li>Campo: fecha, lugar, persona y hallazgos</li><li>Evidencias: fotos, audios y notas</li></ul><p class="ex">En las fichas, cada dato indica si viene del campo o de documentos.</p></div>
   </div>
   <div class="diag">
-   <button class="zoom" data-src="img/diagrama-golfo.jpg" data-cap="Estructura de la información recolectada: Golfo de Fonseca"><img src="img/diagrama-golfo.jpg" alt="Diagrama de la estructura de la información del Golfo de Fonseca"></button>
-   <button class="zoom" data-src="img/diagrama-catedral.jpg" data-cap="Estructura de la información recolectada: Catedral de San Miguel"><img src="img/diagrama-catedral.jpg" alt="Diagrama de la estructura de la información de la Catedral de San Miguel"></button>
+   <button class="zoom" data-src="img/diagrama-golfo.jpg" data-cap="Estructura de la información recolectada: Golfo de Fonseca"><img src="img/diagrama-golfo.jpg" alt="Diagrama de la estructura de la información del Golfo de Fonseca"><span>Estructura de la información recolectada: Golfo de Fonseca. Toca para ampliar.</span></button>
+   <button class="zoom" data-src="img/diagrama-catedral.jpg" data-cap="Estructura de la información recolectada: Catedral de San Miguel"><img src="img/diagrama-catedral.jpg" alt="Diagrama de la estructura de la información de la Catedral de San Miguel"><span>Estructura de la información recolectada: Catedral de San Miguel. Toca para ampliar.</span></button>
   </div>
  </div>
 </section>
