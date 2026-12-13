@@ -13,10 +13,19 @@ Sitio estático: HTML, CSS y JavaScript sin compilación. Abrir `index.html` o p
 
 Los códigos QR de cada ficha se generan solos con la dirección donde se publique el sitio.
 
+## Funciones
+
+- Versión en español e inglés (botón ES/EN, se recuerda la elección).
+- Tema claro y oscuro.
+- Descarga de cada ficha en PDF (botón en cada ficha; usa «Guardar como PDF» en el diálogo de impresión).
+- Vista previa al compartir el enlace (Open Graph, imagen `og.jpg`).
+- Fotos en WebP con carga diferida y miniaturas en `img/mini/`.
+
 ## Estructura
 
 - `index.html`: página completa (inicio, fichas, mapa, voces del campo, galería, cómo contribuir, fuentes y equipo).
-- `img/`: fotografías propias, diagramas y logotipo.
+- `img/`: fotografías propias en WebP, miniaturas (`img/mini/`), diagramas y logotipo.
+- `og.jpg`: imagen de vista previa para redes sociales.
 - `media/`: relatos en audio (MP3) y video del golfo (MP4).
 - `js/qrcode.js`: biblioteca qrcode-generator (licencia MIT, Kazuhiko Arase).
 
