@@ -429,6 +429,47 @@ nav.main a.on{color:#fff}
  .credits td:last-child{white-space:normal}
 }
 </style>
+
+<style id="tablas2">
+.tbl{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--cardline);box-shadow:var(--shadow);margin:0;color:var(--ink)}
+.tbl caption{caption-side:top;text-align:left;padding:0 0 12px;font-family:Fraunces,Georgia,serif;font-size:21px;font-weight:600}
+.tbl thead tr,.thead-bar{background:linear-gradient(90deg,#0f4a6b,#137483)}
+.tbl thead th{color:#fff;font-weight:600;font-size:14.5px;line-height:1.35;padding:14px 18px;text-align:left;border:0}
+.tbl thead th+th{border-left:1px solid #ffffff22}
+.tbl tbody th,.tbl tbody td{padding:13px 18px;text-align:left;vertical-align:top;line-height:1.55;font-size:15px;border:0;border-bottom:1px solid var(--cardline);background:var(--card);transition:background .2s}
+.tbl tbody th{font-weight:600}
+.tbl tbody td{border-left:1px solid var(--cardline)}
+.tbl tbody tr:nth-child(even)>*{background:color-mix(in srgb,var(--teal) 6%,var(--card))}
+.tbl tbody tr:last-child>*{border-bottom:0}
+.tbl tbody tr:hover>*{background:color-mix(in srgb,var(--teal) 12%,var(--card))}
+.members-t{margin-top:16px}
+.members-t td{font-variant-numeric:tabular-nums;color:var(--teal);font-weight:600}
+.members-t .dev{margin-top:6px}
+.log article{border-top:0!important;padding-top:0}
+.log h3{margin-bottom:.6em}
+.log-t{margin:0 0 14px;--card:#ffffff0d;--cardline:#ffffff1f;color:#eef5f9;box-shadow:0 12px 30px #0004}
+.log-t tbody th{color:#9fe3ee}
+.log article:nth-child(1) .log-t thead tr{background:linear-gradient(90deg,#8a5a00,#c98a1c)}
+.log article:nth-child(2) .log-t thead tr{background:linear-gradient(90deg,#1d6b46,#2e9b6a)}
+.refs-box{border-radius:16px;overflow:hidden;background:var(--card);border:1px solid var(--cardline);box-shadow:var(--shadow)}
+.thead-bar{color:#fff;font-weight:600;font-size:14.5px}
+.thead-bar span{display:block;padding:14px 20px}
+.refs{margin:0}
+.refs li{margin:0!important;padding:13px 20px 13px calc(20px + 2em)!important;text-indent:-2em;border-bottom:1px solid var(--cardline)!important;max-width:none;transition:background .2s}
+.refs li:nth-child(even){background:color-mix(in srgb,var(--teal) 6%,var(--card))}
+.refs li:last-child{border-bottom:0!important}
+.refs li:hover{background:color-mix(in srgb,var(--teal) 12%,var(--card))}
+.fhdr{display:grid;grid-template-columns:232px minmax(0,1fr);border-radius:16px 16px 0 0;border:1px solid var(--cardline);border-bottom:0}
+.fhdr span+span{border-left:1px solid #ffffff22}
+.fhdr+.fields{border-radius:0 0 16px 16px}
+.f>dd{border-left:1px solid var(--cardline)}
+.fields .f{transition:background .2s}
+.fields .f:hover>dd{background:color-mix(in srgb,var(--tone) 10%,var(--card))!important}
+.fields .f:hover>dt{background:color-mix(in srgb,var(--tone) 22%,var(--card))!important}
+@media(max-width:640px){.fhdr{grid-template-columns:1fr}.fhdr span+span{display:none}.f>dd{border-left:0}}
+.refs a{word-break:normal!important;overflow-wrap:anywhere}
+@media(max-width:600px){.members-t col:nth-child(1){width:58%!important}.members-t col:nth-child(2){width:42%!important}.members-t td{font-size:13.5px!important}.tbl{table-layout:fixed}.tbl tbody th,.tbl tbody td,.tbl thead th{padding:11px 14px;font-size:14.5px}}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -583,6 +624,7 @@ nav.main a.on{color:#fff}
    </div>
    <img src="img/golfo-horizonte.jpg" alt="Horizonte del Golfo de Fonseca con mar azul intenso">
   </div>
+  <div class="thead-bar fhdr" aria-hidden="true"><span>Campo</span><span>Contenido</span></div>
   <dl class="fields">
    <div class="f"><dt>Nombre</dt><dd><p><b>Nombre oficial:</b> Golfo de Fonseca. <span class="o d">Documental</span></p><p><b>Sectores conocidos localmente:</b> Bahía de La Unión; esteros El Tamarindo, El Icacal y Las Tunas; islas Meanguera, Conchagüita y Zacatillo. <span class="o c">Entrevista</span></p></dd></div>
    <div class="f"><dt>Tipo</dt><dd>Patrimonio natural: ecosistema marino-costero, estuarino, insular y de transición.</dd></div>
@@ -618,6 +660,7 @@ nav.main a.on{color:#fff}
    </div>
    <img src="img/cat-altar.jpg" alt="Altar mayor de la Catedral con la imagen de Nuestra Señora de la Paz">
   </div>
+  <div class="thead-bar fhdr" aria-hidden="true"><span>Campo</span><span>Contenido</span></div>
   <dl class="fields">
    <div class="f"><dt>Nombre</dt><dd><p><b>Nombre oficial:</b> Catedral Basílica Santuario Nuestra Señora de la Paz.</p><p><b>Nombre popular:</b> Catedral de San Miguel.</p></dd></div>
    <div class="f"><dt>Tipo</dt><dd>Patrimonio cultural material inmueble, con bienes culturales muebles asociados: imágenes religiosas, pinturas, crucifijos y vitrales.</dd></div>
@@ -658,12 +701,12 @@ nav.main a.on{color:#fff}
   <div class="log">
    <article>
     <h3>Bitácora: Catedral de San Miguel</h3>
-    <dl><dt>Fecha</dt><dd>11 de diciembre de 2026</dd><dt>Lugar</dt><dd>Catedral Basílica Nuestra Señora de la Paz</dd><dt>Persona</dt><dd>Feligrés de la Iglesia católica, adulto mayor</dd><dt>Actividad</dt><dd>Observación y entrevista</dd></dl>
+    <table class="tbl log-t"><colgroup><col style="width:30%"><col style="width:70%"></colgroup><thead><tr><th scope="col">Dato</th><th scope="col">Registro</th></tr></thead><tbody><tr><th scope="row">Fecha</th><td>11 de diciembre de 2026</td></tr><tr><th scope="row">Lugar</th><td>Catedral Basílica Nuestra Señora de la Paz</td></tr><tr><th scope="row">Persona</th><td>Feligrés de la Iglesia católica, adulto mayor</td></tr><tr><th scope="row">Actividad</th><td>Observación y entrevista</td></tr></tbody></table>
     <p>Conocimos la historia del templo por el testimonio del feligrés: cimientos de piedra volcánica traída en carretas y piso traído desde Honduras. Observamos su arquitectura, imágenes y vitrales, y comprendimos que la Catedral es un símbolo del orgullo y la historia migueleña.</p>
    </article>
    <article>
     <h3>Bitácora: Golfo de Fonseca</h3>
-    <dl><dt>Fecha</dt><dd>12 de diciembre de 2026</dd><dt>Lugar</dt><dd>Zona costera de La Unión, Parque de la Familia</dd><dt>Persona</dt><dd>Actor local clave (identidad resguardada)</dd><dt>Actividad</dt><dd>Observación exterior y entrevista</dd></dl>
+    <table class="tbl log-t"><colgroup><col style="width:30%"><col style="width:70%"></colgroup><thead><tr><th scope="col">Dato</th><th scope="col">Registro</th></tr></thead><tbody><tr><th scope="row">Fecha</th><td>12 de diciembre de 2026</td></tr><tr><th scope="row">Lugar</th><td>Zona costera de La Unión, Parque de la Familia</td></tr><tr><th scope="row">Persona</th><td>Actor local clave (identidad resguardada)</td></tr><tr><th scope="row">Actividad</th><td>Observación exterior y entrevista</td></tr></tbody></table>
     <p>Observamos el entorno costero sin entrar al interior del golfo. La entrevista aportó información sobre manglares, esteros e islas como Meanguera y Conchagüita, sus especies, amenazas como la tala, los incendios y la pesca no sostenible, y las acciones para protegerlo.</p>
    </article>
   </div>
@@ -732,6 +775,8 @@ nav.main a.on{color:#fff}
  <div class="wrap">
   <p class="kicker">Fuentes y créditos</p>
   <h2 id="t-fuentes">Referencias</h2>
+  <div class="refs-box">
+  <div class="thead-bar" aria-hidden="true"><span>Referencias en formato APA</span></div>
   <ol class="refs">
    <li>ACI Prensa. (s.f.). <i>El templo Catedral Basílica</i>. <a href="https://www.aciprensa.com/recurso/2417/el-templo-catedral-basilica">https://www.aciprensa.com/recurso/2417/el-templo-catedral-basilica</a></li>
    <li>Asamblea Legislativa de El Salvador. (1993). <i>Ley Especial de Protección al Patrimonio Cultural de El Salvador</i> (Decreto Legislativo n.º 513). Diario Oficial n.º 98, Tomo 319.</li>
@@ -746,6 +791,7 @@ nav.main a.on{color:#fff}
    <li>Programa de las Naciones Unidas para el Desarrollo. (2020). <i>Informe proyecto piloto en El Salvador: Fortalecimiento de la gobernanza ambiental y resiliencia en el Golfo de Fonseca</i>. <a href="https://info.undp.org/docs/pdc/Documents/SLV/00121775%20Informe%20final%20y%20lecciones%20aprendidas%20300520.pdf">https://info.undp.org/docs/pdc/Documents/SLV/00121775%20Informe%20final%20y%20lecciones%20aprendidas%20300520.pdf</a></li>
    <li>Wikipedia. (s.f.). <i>Golfo de Fonseca</i>. <a href="https://es.wikipedia.org/wiki/Golfo_de_Fonseca">https://es.wikipedia.org/wiki/Golfo_de_Fonseca</a></li>
   </ol>
+  </div>
 
   <h3 style="margin-top:36px">Créditos de imágenes y multimedia</h3>
   <div class="scroll">
@@ -771,15 +817,12 @@ nav.main a.on{color:#fff}
     <p>Proyecto sobre patrimonio natural y cultural de El Salvador, diciembre de 2026.</p>
     <p><b>Universidad Gerardo Barrios</b> · Facultad de Ciencia y Tecnología · Ingeniería en Sistemas y Redes Informáticas</p>
     <p><b>Asignatura:</b> Sociología General<br><b>Docente:</b> Lic. Kevin Francisco Muñoz Paniagua</p>
-    <ul class="members">
-     <li>Mónica Alessandra Bonilla Escobar <span>SMSS144822</span></li>
-     <li>Yesy Emilia Benítez Ríos <span>SMSS936120</span></li>
-     <li>Edgar Arnoldo Campillo Orellana <span>SMSS016224</span></li>
-     <li>Michaell Daniel Chavarría Romero <span>SMSS077926</span></li>
-     <li>Fabian Antonio Escobar Romero <span>SMSS133126</span></li>
-     <li>Andy Jhoan Navarrete Ramos <span>SMSS074626</span></li>
-     <li>Abraham Bladimir Umanzor Vasquez <span>SMSS201426</span><b class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Desarrollo web del sitio (frontend)</b></li>
-    </ul>
+    <table class="tbl members-t">
+     <caption>Integrantes del equipo</caption>
+     <colgroup><col style="width:68%"><col style="width:32%"></colgroup>
+     <thead><tr><th scope="col">Integrante</th><th scope="col">Carné</th></tr></thead>
+     <tbody><tr><th scope="row">Mónica Alessandra Bonilla Escobar</th><td>SMSS144822</td></tr><tr><th scope="row">Yesy Emilia Benítez Ríos</th><td>SMSS936120</td></tr><tr><th scope="row">Edgar Arnoldo Campillo Orellana</th><td>SMSS016224</td></tr><tr><th scope="row">Michaell Daniel Chavarría Romero</th><td>SMSS077926</td></tr><tr><th scope="row">Fabian Antonio Escobar Romero</th><td>SMSS133126</td></tr><tr><th scope="row">Andy Jhoan Navarrete Ramos</th><td>SMSS074626</td></tr><tr><th scope="row">Abraham Bladimir Umanzor Vasquez<br><b class="dev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg>Desarrollo web del sitio (frontend)</b></th><td>SMSS201426</td></tr></tbody>
+    </table>
    </div>
   </div>
  </div>
