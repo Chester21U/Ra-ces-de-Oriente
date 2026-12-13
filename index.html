@@ -661,6 +661,8 @@ const qrSvg=t=>{const q=qrcode(0,'M');q.addData(t);q.make();const n=q.getModuleC
 ['golfo','catedral'].forEach(h=>{const el=document.getElementById('qr-'+h);try{el.innerHTML=qrSvg(SITE+'#'+h)}catch(e){el.textContent='Código QR no disponible'}});
 document.querySelectorAll('.cp').forEach(b=>b.onclick=async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(SITE+'#'+b.dataset.h);b.textContent='Enlace copiado'}catch(e){b.textContent=SITE+'#'+b.dataset.h}setTimeout(()=>b.textContent=t,2500)});
 
+/* solo un audio o video a la vez */
+document.addEventListener('play',e=>{document.querySelectorAll('audio,video').forEach(m=>{if(m!==e.target&&!m.paused)m.pause()})},true);
 /* navegación por ancla */
 const jump=()=>{const h=location.hash.slice(1);if(h){const el=document.getElementById(h);if(el)el.scrollIntoView()}};
 addEventListener('hashchange',jump);if(location.hash)setTimeout(jump,300);
