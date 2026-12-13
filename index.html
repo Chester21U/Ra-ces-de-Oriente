@@ -388,6 +388,47 @@ nav.main a.on{color:#fff}
 :root[data-theme=dark] .gal img,:root[data-theme=dark] .fhead img,:root[data-theme=dark] .card img{filter:brightness(.94)}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]) .diag button img{filter:brightness(.9) contrast(1.05)}}
 </style>
+
+<style id="tablas">
+.inv,.credits{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0;border-radius:16px;overflow:hidden;background:var(--card);margin:0}
+.inv{margin-top:8px}
+.inv caption{caption-side:top;text-align:left;padding:28px 0 14px;font-family:Fraunces,Georgia,serif;font-size:clamp(21px,2.2vw,26px);font-weight:600;color:var(--ink)}
+.inv thead tr,.credits thead tr{background:linear-gradient(90deg,#0f4a6b,#137483)}
+.inv th,.credits th{background:transparent!important;color:#fff;font-weight:600;font-size:14.5px;line-height:1.35;padding:15px 20px;text-align:left;vertical-align:middle;border:0}
+.inv td,.credits td{padding:16px 20px;vertical-align:top;line-height:1.6;font-size:15px;border:0;border-bottom:1px solid var(--cardline);background:var(--card);transition:background .2s}
+.inv tbody tr:nth-child(even) td,.credits tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--teal) 6%,var(--card))}
+.inv tbody tr:last-child td,.credits tbody tr:last-child td{border-bottom:0}
+.inv tbody tr:hover td,.credits tbody tr:hover td{background:color-mix(in srgb,var(--teal) 12%,var(--card))}
+.inv td:first-child,.credits td:first-child{font-weight:600;color:var(--ink)}
+.credits td:last-child,.credits th:last-child{white-space:nowrap}
+.inv th+th,.inv td+td,.credits th+th,.credits td+td{border-left:1px solid var(--cardline)}
+.inv thead th+th,.credits thead th+th{border-left:1px solid #ffffff22}
+.fields .f{grid-template-columns:232px minmax(0,1fr);align-items:stretch}
+.f>dt{padding:18px 22px;font-size:15px;line-height:1.55;font-weight:600}
+.f>dt small{margin-top:4px;font-weight:500}
+.f>dd{padding:18px 24px;line-height:1.6;font-size:15.5px}
+.f dd p{margin:0 0 .6em}.f dd p:last-child{margin-bottom:0}
+.f dd ul{margin:0;padding-left:1.15em}.f dd li{margin:0 0 .4em;padding-left:.15em}.f dd li:last-child{margin-bottom:0}
+.f dd ul+a,.f dd ul+p{display:inline-block;margin-top:.6em}
+.f dd .field-note{margin:.75em 0 0}.f dd .field-note:first-child{margin-top:0}
+.f dd .state{margin:.5em 0 .75em}
+.fields .f+.f{border-top:1px solid var(--cardline)}
+@media(max-width:640px){.fields .f{grid-template-columns:1fr}.f>dt{padding:14px 18px 10px}.f>dd{padding:12px 18px 16px}}
+@media(max-width:600px){
+ .inv,.credits{table-layout:auto}
+ .stack,.stack tbody{display:block;width:100%}.stack colgroup{display:none}
+ .stack{border:0!important;background:transparent!important;border-radius:0;overflow:visible}
+ .stack caption{display:block;padding:20px 0 12px}
+ .stack tbody{border:1px solid var(--cardline);border-radius:16px;overflow:hidden;background:var(--card)}
+ .stack thead{display:none}
+ .stack tr{display:block;padding:6px 0;border-bottom:1px solid var(--cardline)}
+ .stack tbody tr:last-child{border-bottom:0}
+ .stack td{display:block;padding:6px 18px!important;border:0!important;background:transparent!important;font-size:14.5px}
+ .stack tbody tr:nth-child(even){background:color-mix(in srgb,var(--teal) 6%,var(--card))}
+ .stack td::before{display:block;float:none;width:auto;margin:0 0 2px;font-size:12.5px;font-weight:700;color:var(--teal);white-space:normal}
+ .credits td:last-child{white-space:normal}
+}
+</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -487,7 +528,8 @@ nav.main a.on{color:#fff}
   <div class="scroll">
   <table class="inv stack">
    <caption>Inventario del patrimonio (Etapa 1)</caption>
-   <thead><tr><th>Nombre del bien</th><th>Clasificación</th><th>Relación con categorías legales o criterios</th><th>Fuente consultada</th></tr></thead>
+   <colgroup><col style="width:18%"><col style="width:24%"><col style="width:31%"><col style="width:27%"></colgroup>
+   <thead><tr><th scope="col">Nombre del bien</th><th scope="col">Clasificación</th><th scope="col">Relación con categorías legales o criterios</th><th scope="col">Fuente consultada</th></tr></thead>
    <tbody>
     <tr><td>Golfo de Fonseca</td><td>Patrimonio natural: ecosistema marino-costero, estuarino, insular y de transición</td><td>Incluye el Área Natural Protegida Complejo Conchagua y bosques salados (manglares). Se relaciona con los criterios Ramsar de humedales representativos, biodiversidad y zonas de crianza de peces.</td><td>Observación exterior desde el Parque de la Familia (12 de diciembre de 2026), entrevista y documentos técnicos (MARN; FIAES/FUNSALPRODESE)</td></tr>
     <tr><td>Catedral Basílica Nuestra Señora de la Paz</td><td>Patrimonio cultural material inmueble, con bienes muebles asociados (imágenes religiosas y vitrales)</td><td>No aplica categoría de la Ley de Áreas Naturales Protegidas ni criterio Ramsar; destaca por su valor histórico, arquitectónico e identitario.</td><td>Bitácora de campo, entrevista a un feligrés adulto mayor (11 de diciembre de 2026) y observación arquitectónica en el sitio</td></tr>
@@ -708,7 +750,9 @@ nav.main a.on{color:#fff}
   <h3 style="margin-top:36px">Créditos de imágenes y multimedia</h3>
   <div class="scroll">
   <table class="credits stack">
-   <thead><tr><th>Material</th><th>Autoría</th><th>Licencia</th></tr></thead>
+   <caption class="sr" style="position:absolute;left:-9999px">Créditos de imágenes y multimedia</caption>
+   <colgroup><col style="width:44%"><col style="width:40%"><col style="width:16%"></colgroup>
+   <thead><tr><th scope="col">Material</th><th scope="col">Autoría</th><th scope="col">Licencia</th></tr></thead>
    <tbody>
     <tr><td>Fotografías del Golfo de Fonseca y video de la costa de La Unión</td><td>Equipo de investigación, 12 de diciembre de 2026</td><td>CC BY-NC 4.0</td></tr>
     <tr><td>Fotografías de la Catedral, interiores, vitrales y entrevista</td><td>Equipo de investigación, 11 de diciembre de 2026, con autorización</td><td>CC BY-NC 4.0</td></tr>
