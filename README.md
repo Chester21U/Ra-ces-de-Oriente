@@ -31,6 +31,7 @@ Cada ficha tiene nombre, tipo, categoría de protección, ubicación, descripci�
 
 ## Qué tiene el sitio
 
+- Video donde el equipo explica cómo funciona el sitio
 - Las dos fichas técnicas completas
 - Mapa con la ubicación de los dos lugares
 - Audios con relatos sobre la Catedral y un video del Golfo
@@ -49,7 +50,7 @@ Usamos solo HTML, CSS y JavaScript, sin frameworks. Los códigos QR se generan c
 index.html      página principal (contenido, estilos y scripts)
 img/            fotos, diagramas y logo
 img/mini/       miniaturas de la galería
-media/          audios y video
+media/          audios, video del Golfo y video del recorrido
 js/qrcode.js    librería para los QR
 documentos/     PDF de respaldo de las etapas 1 a 3
 docs/           capturas de este README
