@@ -38,6 +38,7 @@ Cada ficha tiene nombre, tipo, categoría de protección, ubicación, descripci�
 - Versión en español y en inglés
 - Tema claro y oscuro
 - Código QR y descarga en PDF de cada ficha
+- Sección de documentos con los PDF originales de las etapas 1 a 3, para leerlos en el sitio o descargarlos
 - Se adapta a celular, tablet y computadora
 
 ## Cómo está hecho
@@ -50,6 +51,7 @@ img/            fotos, diagramas y logo
 img/mini/       miniaturas de la galería
 media/          audios y video
 js/qrcode.js    librería para los QR
+documentos/     PDF de respaldo de las etapas 1 a 3
 docs/           capturas de este README
 ```
 
