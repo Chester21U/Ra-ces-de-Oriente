@@ -14,7 +14,7 @@ Sitio publicado: https://chester21u.github.io/Ra-ces-de-Oriente/
 
 Este sitio es la Etapa 4 del proyecto de patrimonio natural y cultural de la materia Sociología General, en la Universidad Gerardo Barrios. En las etapas anteriores escogimos los dos bienes, buscamos información, hicimos las visitas de campo y armamos las fichas técnicas. Aquí juntamos todo para que cualquier persona lo pueda consultar.
 
-- Golfo de Fonseca, La Unión. Patrimonio natural. Visita: 12 de diciembre de 2026.
+- Golfo de Fonseca, La Unión. Patrimonio natural. Visita: 11 de diciembre de 2026.
 - Catedral Basílica Nuestra Señora de la Paz, San Miguel. Patrimonio cultural. Visita: 11 de diciembre de 2026.
 
 Cada ficha tiene nombre, tipo, categoría de protección, ubicación, descripción, historia, valor patrimonial, estado de conservación, amenazas y acciones para conservarlo. También se indica qué datos salieron del trabajo de campo y cuáles de la consulta documental.
